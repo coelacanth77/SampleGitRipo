@@ -11,6 +11,7 @@ namespace WebApplication1.Controllers
         // GET: Product
         public ActionResult Index()
         {
+            // test
             return View();
         }
     }
